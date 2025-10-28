@@ -114,5 +114,6 @@ def main():
     # bot.loop.create_task(clean_old_screenshots())
     # bot.run()
 
-if _name_ == "_main_":
+if __name__ == "__main__":
+
     main()
