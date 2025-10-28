@@ -1,0 +1,7 @@
+# Web server for Railway
+flask
+
+# Telegram & DB (uncomment when you go live)
+# pyrogram==2.0.106
+# tgcrypto
+# pymongo
